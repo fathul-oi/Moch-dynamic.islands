@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Moch Island
+Comment=Dynamic Island dengan maskot lapis lazuli
+Exec=/usr/bin/moch-island
+Icon=moch-island
+Terminal=false
+Categories=Utility;
