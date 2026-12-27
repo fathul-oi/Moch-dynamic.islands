@@ -1,0 +1,4 @@
+PyQt6>=6.5
+qrcode>=7.4
+PyQt6-WebEngine>=6.5
+python-xlib>=0.33

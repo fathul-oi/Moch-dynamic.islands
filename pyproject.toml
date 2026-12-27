@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moch-island"
+dynamic = ["version"]
+requires-python = ">=3.10"
+dependencies = ["PyQt6>=6.5", "qrcode>=7.4", "PyQt6-WebEngine>=6.5", "python-xlib>=0.33"]
+
+[project.scripts]
+moch-island = "moch_island.__main__:main"
+
+[tool.setuptools]
+packages = ["moch_island"]
+
+[tool.setuptools.package-data]
+moch_island = ["ui/*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "moch_island.__version__"}
